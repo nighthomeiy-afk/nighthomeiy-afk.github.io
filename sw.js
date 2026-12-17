@@ -2,7 +2,7 @@
 // - Supabase ve diğer dış adresler hiç önbelleğe alınmaz (giriş ve veri her zaman canlı gelir).
 // - Sayfa (HTML) önce ağdan istenir; ağ yoksa son kaydedilen kabuk açılır.
 // - /_next/static/ dosyaları içerik özetli adlara sahiptir; önbellekten verilir.
-const CACHE = "yildiz-os-v0.5";
+const CACHE = "yildiz-os-v0.6";
 const SHELL = ["./", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
